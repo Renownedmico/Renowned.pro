@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web3 Pro Launch</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Background + Effects -->
+  <div class="background-image"></div>
+  <div class="overlay"></div>
+  <canvas id="particles"></canvas>
+
+  <!-- Main Content -->
+  <div class="background-wrapper">
+    <div class="content">
+
+      <!-- Header -->
+      <header class="sticky">
+        <h1> Renowned Web3 Pro Launch</h1>
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#order">Order</a>
+          <a href="#payment">Payment</a>
+        </nav>
+      </header>
+
+      <!-- Hero -->
+      <section class="hero">
+        <h2><img src="image/image.png" class="icon" alt="BTC" /> Launch Your Web3 Project</h2>
+        <p>Marketing, Dev, Listing — Your all-in-one Web3 growth solution.</p>
+        <a href="#order" class="btn-glow">Get Started</a>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+          <div class="card">
+            <h3>Marketing</h3>
+            <p>Shilling, blueticks x and Telegram raidings, social media & influencer outreach.</p>
+          </div>
+          <div class="card">
+            <h3>Launch</h3>
+            <p>Smart contract deployment, launchpad guidance & community hype building.</p>
+          </div>
+          <div class="card">
+            <h3>Listing</h3>
+            <p>Centralized & decentralized exchange listing support.</p>
+          </div>
+          <div class="card">
+            <h3>Frontend Dev</h3>
+            <p>Responsive, modern dApps & websites.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order Form -->
+      <section id="order" class="form-section">
+        <h2>Place an Order</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Email" required>
+          <select required>
+            <option value="">Select Service</option>
+            <option>Marketing</option>
+            <option>Launch</option>
+            <option>Listing</option>
+            <option>Frontend</option>
+          </select>
+          <textarea placeholder="Describe your project..." required></textarea>
+          <button type="submit" class="btn-glow">Submit</button>
+        </form>
+      </section>
+
+      <!-- Payment Form -->
+      <section id="payment" class="form-section">
+        <h2>Make a Payment</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="number" placeholder="Amount in USD" min="50" required>
+          <select required>
+            <option value="">Select Method</option>
+            <option>Crypto (ETH, USDT, BNB)</option>
+            <option>PayPal</option>
+            <option>Bank Transfer</option>
+          </select>
+          <button type="submit" class="btn-glow">Pay</button>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2025 Renowned Web3 Pro Launch. Built with Crypto Energy 💥</p>
+        <div class="social-links">
+          <a href="https://t.me/Kalarmity" target="_blank" aria-label="Telegram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Logo">
+          </a>
+          <a href="https://x.com/onlyrenowned?s=21" target="_blank" aria-label="Twitter">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter Logo">
+          </a>
+
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS('particles', {
+      particles: {
+        number: { value: 70 },
+        color: { value: "#00ffee" },
+        shape: { type: "circle" },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 120,
+          color: "#00ffee",
+          opacity: 0.4,
+          width: 1
+        },
+        move: {
+          enable: true,
+          speed: 2
+        }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "grab" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          grab: { distance: 140, line_linked: { opacity: 1 } },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+
+    // Smooth Scroll
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
